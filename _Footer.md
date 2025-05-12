@@ -1,0 +1,1 @@
+Provjera, kako izgleda footer.
